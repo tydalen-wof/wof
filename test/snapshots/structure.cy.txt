@@ -22,7 +22,7 @@ details.group
 details.group
   summary.group-h Cymru
   details.comp
-    summary.comp-h Novira Cymru North
+    summary.comp-h Novira Gogledd Cymru
     details.rest
       summary.rest-s
       row | Sad 14 Tach 14:00 | Bala Town v Holyhead Hotspur | I'w gadarnhau

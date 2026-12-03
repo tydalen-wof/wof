@@ -173,7 +173,7 @@ test('lines the page writes itself in "Before you travel" are translated, with n
   const body = unescape(cy);
   assert.match(body, /Cynghrair Un: Gohiriwyd Bromley v Notts County, Sad 14 Tach\. Peidiwch â theithio nes bod dyddiad newydd\./);
   assert.match(body, /Cynghrair Un: amser cychwyn i'w gadarnhau ar gyfer Barnsley v Sheffield Wednesday, Gwe 20 Tach\./);
-  assert.match(body, /Novira Cymru North: lleoliad i'w gadarnhau ar gyfer Bala Town v Holyhead Hotspur, Sad 14 Tach\./);
+  assert.match(body, /Novira Gogledd Cymru: lleoliad i'w gadarnhau ar gyfer Bala Town v Holyhead Hotspur, Sad 14 Tach\./);
   assert.match(body, /Heb eu dangos yr wythnos hon, gan nad oes unrhyw un o'r timau a enwir \(config\/teams\.json\) yn chwarae: Y Bencampwriaeth, Cynghrair Europa UEFA\./);
   assert.match(body, /Gwiriwyd am<\/p><p>2026-11-12 05:30 GMT \(amser y DU\)/);
   assert.match(body, /Uwch Gynghrair Lloegr: Premier League \(official feed\) \(prif restr\); Sky Sports \(croeswirio\)\. ESPN wedi methu: HTTP 403\./);
