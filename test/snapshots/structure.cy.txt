@@ -64,7 +64,7 @@ details.group
       row | Sad 14 Tach 15:00 | Bromley v Notts County Gohiriwyd | Hayes Lane
       row | Gwe 20 Tach I'w gadarnhau | Barnsley v Sheffield Wednesday | I'w gadarnhau
   details.comp
-    summary.comp-h Southern League Premier South
+    summary.comp-h Cynghrair y De: Uwch Adran y De
     row | Sad 14 Tach 15:00 | Hanwell Town v Plymouth Parkway | Oliver Connell and Sons Community Stadium
     row | Sad 21 Tach 15:00 | Plymouth Parkway v Malvern Town | Bolitho Park TE5 7ST
   section.comp-empty Cwpan yr FA Methwyd â darllen y ffynhonnell. Gweler 'Cyn i chi deithio'.
