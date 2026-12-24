@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T11:43:02.339Z",
-  "checkedAt": "2026-12-17 11:43 GMT",
+  "generatedAt": "2026-12-24T12:31:28.827Z",
+  "checkedAt": "2026-12-24 12:31 GMT",
   "window": {
-    "start": "2026-12-17",
-    "end": "2026-12-27"
+    "start": "2026-12-24",
+    "end": "2027-01-03"
   },
   "notes": [],
   "hidden": [
@@ -131,110 +131,6 @@
       "unavailable": false,
       "fixtures": [
         {
-          "date": "2026-12-18",
-          "time": "19:45",
-          "home": "Bangor City 1876",
-          "away": "Holyhead Hotspur",
-          "venue": null,
-          "competition": "Novira Cymru North",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "FAW Cymru Leagues website"
-          ]
-        },
-        {
-          "date": "2026-12-18",
-          "time": "19:45",
-          "home": "Buckley Town",
-          "away": "Caersws",
-          "venue": null,
-          "competition": "Novira Cymru North",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "FAW Cymru Leagues website"
-          ]
-        },
-        {
-          "date": "2026-12-18",
-          "time": "19:45",
-          "home": "Newtown",
-          "away": "Mold Alexandra",
-          "venue": null,
-          "competition": "Novira Cymru North",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "FAW Cymru Leagues website"
-          ]
-        },
-        {
-          "date": "2026-12-18",
-          "time": "19:45",
-          "home": "Ruthin Town",
-          "away": "Brickfield Rangers",
-          "venue": null,
-          "competition": "Novira Cymru North",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "FAW Cymru Leagues website"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "14:00",
-          "home": "Bala Town",
-          "away": "Penrhyncoch",
-          "venue": null,
-          "competition": "Novira Cymru North",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "FAW Cymru Leagues website"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "14:00",
-          "home": "Denbigh Town",
-          "away": "Guilsfield",
-          "venue": null,
-          "competition": "Novira Cymru North",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "FAW Cymru Leagues website"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "14:00",
-          "home": "Rhyl 1879",
-          "away": "Llanuwchllyn",
-          "venue": null,
-          "competition": "Novira Cymru North",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "FAW Cymru Leagues website"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "14:30",
-          "home": "Porthmadog",
-          "away": "Gresford Athletic",
-          "venue": null,
-          "competition": "Novira Cymru North",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "FAW Cymru Leagues website"
-          ]
-        },
-        {
           "date": "2026-12-26",
           "time": "13:00",
           "home": "Denbigh Town",
@@ -337,6 +233,110 @@
           "sources": [
             "FAW Cymru Leagues website"
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "12:00",
+          "home": "Guilsfield",
+          "away": "Newtown",
+          "venue": null,
+          "competition": "Novira Cymru North",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "FAW Cymru Leagues website"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "14:00",
+          "home": "Bala Town",
+          "away": "Porthmadog",
+          "venue": null,
+          "competition": "Novira Cymru North",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "FAW Cymru Leagues website"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "14:00",
+          "home": "Bangor City 1876",
+          "away": "Denbigh Town",
+          "venue": null,
+          "competition": "Novira Cymru North",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "FAW Cymru Leagues website"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "14:00",
+          "home": "Caersws",
+          "away": "Penrhyncoch",
+          "venue": null,
+          "competition": "Novira Cymru North",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "FAW Cymru Leagues website"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "14:00",
+          "home": "Gresford Athletic",
+          "away": "Llanuwchllyn",
+          "venue": null,
+          "competition": "Novira Cymru North",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "FAW Cymru Leagues website"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "14:00",
+          "home": "Holyhead Hotspur",
+          "away": "Rhyl 1879",
+          "venue": "The New Oval",
+          "competition": "Novira Cymru North",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "FAW Cymru Leagues website"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "14:00",
+          "home": "Mold Alexandra",
+          "away": "Brickfield Rangers",
+          "venue": null,
+          "competition": "Novira Cymru North",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "FAW Cymru Leagues website"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "14:00",
+          "home": "Ruthin Town",
+          "away": "Buckley Town",
+          "venue": null,
+          "competition": "Novira Cymru North",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "FAW Cymru Leagues website"
+          ]
         }
       ],
       "sources": [
@@ -353,12 +353,14 @@
       "notes": [
         "The FAW page lists no venues. Grounds come from the stored lookup (data/postcodes.json) where known; other venues are TBC.",
         "LL14 4HE for Clywedog Park comes from a single source.",
-        "No postcode stored yet for 9 of 10 home grounds: Bala Town, Bangor City 1876, Buckley Town, Denbigh Town, Newtown, Penrhyncoch, Porthmadog, Rhyl 1879, Ruthin Town. Add one with: node scripts/postcodes.mjs add \"Team\" \"AB1 2CD\""
+        "LL65 2YE is less certain: it is believed to be the postcode of the leisure centre opposite the ground.",
+        "No postcode stored yet for 13 of 15 home grounds: Bala Town, Bangor City 1876, Buckley Town, Caersws, Denbigh Town, Gresford Athletic, Guilsfield, Mold Alexandra, Newtown, Penrhyncoch, Porthmadog, Rhyl 1879 and 1 more. Add one with: node scripts/postcodes.mjs add \"Team\" \"AB1 2CD\""
       ],
       "postponementCheck": "Novira Cymru North: postponements could not be checked: none of the sources for this section report them, or none could be read. Check the clubs before travelling.",
       "hidden": false,
       "postcodes": {
-        "2026-12-26|Brickfield Rangers|Gresford Athletic": "LL14 4HE"
+        "2026-12-26|Brickfield Rangers|Gresford Athletic": "LL14 4HE",
+        "2027-01-02|Holyhead Hotspur|Rhyl 1879": "LL65 2YE"
       },
       "logo": "assets/logos/cymru-north.svg"
     },
@@ -403,146 +405,6 @@
       ],
       "unavailable": false,
       "fixtures": [
-        {
-          "date": "2026-12-19",
-          "time": "12:30",
-          "home": "Brentford",
-          "away": "Newcastle United",
-          "venue": "Gtech Community Stadium",
-          "competition": "Premier League",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Premier League (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Bournemouth",
-          "away": "Coventry City",
-          "venue": "Vitality Stadium",
-          "competition": "Premier League",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Premier League (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Leeds United",
-          "away": "Fulham",
-          "venue": "Elland Road",
-          "competition": "Premier League",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Premier League (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Manchester City",
-          "away": "Hull City",
-          "venue": "Etihad Stadium",
-          "competition": "Premier League",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Premier League (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "17:30",
-          "home": "Liverpool",
-          "away": "Tottenham Hotspur",
-          "venue": "Anfield",
-          "competition": "Premier League",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Premier League (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "time": "14:00",
-          "home": "Brighton & Hove Albion",
-          "away": "Ipswich Town",
-          "venue": "American Express Stadium",
-          "competition": "Premier League",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Premier League (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "time": "14:00",
-          "home": "Nottingham Forest",
-          "away": "Everton",
-          "venue": "The City Ground",
-          "competition": "Premier League",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Premier League (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "time": "14:00",
-          "home": "Sunderland",
-          "away": "Crystal Palace",
-          "venue": "Stadium of Light",
-          "competition": "Premier League",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Premier League (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-20",
-          "time": "16:30",
-          "home": "Arsenal",
-          "away": "Manchester United",
-          "venue": "Emirates Stadium",
-          "competition": "Premier League",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Premier League (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-21",
-          "time": "20:00",
-          "home": "Chelsea",
-          "away": "Aston Villa",
-          "venue": "Stamford Bridge",
-          "competition": "Premier League",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Premier League (official feed)",
-            "Sky Sports"
-          ]
-        },
         {
           "date": "2026-12-26",
           "time": "12:30",
@@ -682,6 +544,276 @@
             "Premier League (official feed)",
             "Sky Sports"
           ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:30",
+          "home": "Hull City",
+          "away": "Leeds United",
+          "venue": "The MKM Stadium",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:30",
+          "home": "Tottenham Hotspur",
+          "away": "Brighton & Hove Albion",
+          "venue": "Tottenham Hotspur Stadium",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "20:15",
+          "home": "Everton",
+          "away": "Manchester City",
+          "venue": "Hill Dickinson Stadium",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "time": "19:30",
+          "home": "Coventry City",
+          "away": "Brentford",
+          "venue": "Coventry Building Society Arena",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "time": "19:30",
+          "home": "Crystal Palace",
+          "away": "Bournemouth",
+          "venue": "Selhurst Park",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "time": "19:30",
+          "home": "Fulham",
+          "away": "Arsenal",
+          "venue": "Craven Cottage",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "time": "19:30",
+          "home": "Manchester United",
+          "away": "Sunderland",
+          "venue": "Old Trafford",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "time": "19:30",
+          "home": "Newcastle United",
+          "away": "Nottingham Forest",
+          "venue": "St. James' Park",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "time": "20:15",
+          "home": "Aston Villa",
+          "away": "Liverpool",
+          "venue": "Villa Park",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "time": "20:15",
+          "home": "Ipswich Town",
+          "away": "Chelsea",
+          "venue": "Portman Road",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "20:00",
+          "home": "Leeds United",
+          "away": "Everton",
+          "venue": "Elland Road",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "12:30",
+          "home": "Brighton & Hove Albion",
+          "away": "Manchester United",
+          "venue": "American Express Stadium",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Arsenal",
+          "away": "Ipswich Town",
+          "venue": "Emirates Stadium",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Brentford",
+          "away": "Crystal Palace",
+          "venue": "Gtech Community Stadium",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Liverpool",
+          "away": "Coventry City",
+          "venue": "Anfield",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Nottingham Forest",
+          "away": "Fulham",
+          "venue": "The City Ground",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Sunderland",
+          "away": "Hull City",
+          "venue": "Stadium of Light",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "17:30",
+          "home": "Bournemouth",
+          "away": "Aston Villa",
+          "venue": "Vitality Stadium",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "time": "14:00",
+          "home": "Chelsea",
+          "away": "Newcastle United",
+          "venue": "Stamford Bridge",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "time": "16:30",
+          "home": "Manchester City",
+          "away": "Tottenham Hotspur",
+          "venue": "Etihad Stadium",
+          "competition": "Premier League",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Premier League (official feed)"
+          ]
         }
       ],
       "sources": [
@@ -718,174 +850,6 @@
       ],
       "unavailable": false,
       "fixtures": [
-        {
-          "date": "2026-12-18",
-          "time": "20:00",
-          "home": "West Bromwich Albion",
-          "away": "Sheffield United",
-          "venue": "The Hawthorns",
-          "competition": "Championship",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "12:30",
-          "home": "Birmingham City",
-          "away": "West Ham United",
-          "venue": "St Andrew's Stadium",
-          "competition": "Championship",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "12:30",
-          "home": "Bristol City",
-          "away": "Cardiff City",
-          "venue": "Ashton Gate Stadium",
-          "competition": "Championship",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "12:30",
-          "home": "Millwall",
-          "away": "Charlton Athletic",
-          "venue": "The Den",
-          "competition": "Championship",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "12:30",
-          "home": "Swansea City",
-          "away": "Preston North End",
-          "venue": "Swansea.com Stadium",
-          "competition": "Championship",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "12:30",
-          "home": "Watford",
-          "away": "Bolton Wanderers",
-          "venue": "Vicarage Road Stadium",
-          "competition": "Championship",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Burnley",
-          "away": "Stoke City",
-          "venue": "Turf Moor",
-          "competition": "Championship",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Derby County",
-          "away": "Lincoln City",
-          "venue": "Pride Park Stadium",
-          "competition": "Championship",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Middlesbrough",
-          "away": "Portsmouth",
-          "venue": "Riverside Stadium",
-          "competition": "Championship",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Norwich City",
-          "away": "Wolverhampton Wanderers",
-          "venue": "Carrow Road",
-          "competition": "Championship",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Southampton",
-          "away": "Blackburn Rovers",
-          "venue": "St Mary's Stadium",
-          "competition": "Championship",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Wrexham",
-          "away": "Queens Park Rangers",
-          "venue": "Racecourse Road",
-          "competition": "Championship",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
         {
           "date": "2026-12-26",
           "time": "12:30",
@@ -1053,6 +1017,330 @@
             "EFL (official feed)",
             "Sky Sports"
           ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "18:00",
+          "home": "Wrexham",
+          "away": "Blackburn Rovers",
+          "venue": "Racecourse Road",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Bristol City",
+          "away": "Stoke City",
+          "venue": "Ashton Gate Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Burnley",
+          "away": "Lincoln City",
+          "venue": "Turf Moor",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Derby County",
+          "away": "Sheffield United",
+          "venue": "Pride Park Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Middlesbrough",
+          "away": "Bolton Wanderers",
+          "venue": "Riverside Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Millwall",
+          "away": "Portsmouth",
+          "venue": "The Den",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Norwich City",
+          "away": "Charlton Athletic",
+          "venue": "Carrow Road",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Swansea City",
+          "away": "Queens Park Rangers",
+          "venue": "Swansea.com Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Watford",
+          "away": "Wolverhampton Wanderers",
+          "venue": "Vicarage Road Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "West Bromwich Albion",
+          "away": "Preston North End",
+          "venue": "The Hawthorns",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "20:00",
+          "home": "Birmingham City",
+          "away": "Cardiff City",
+          "venue": "St Andrew's Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "20:15",
+          "home": "Southampton",
+          "away": "West Ham United",
+          "venue": "St Mary's Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "12:30",
+          "home": "Millwall",
+          "away": "Wolverhampton Wanderers",
+          "venue": "The Den",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Birmingham City",
+          "away": "Portsmouth",
+          "venue": "St Andrew's Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Bristol City",
+          "away": "West Ham United",
+          "venue": "Ashton Gate Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Derby County",
+          "away": "Blackburn Rovers",
+          "venue": "Pride Park Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Middlesbrough",
+          "away": "Preston North End",
+          "venue": "Riverside Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Norwich City",
+          "away": "Lincoln City",
+          "venue": "Carrow Road",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Southampton",
+          "away": "Cardiff City",
+          "venue": "St Mary's Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Swansea City",
+          "away": "Charlton Athletic",
+          "venue": "Swansea.com Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Watford",
+          "away": "Queens Park Rangers",
+          "venue": "Vicarage Road Stadium",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "West Bromwich Albion",
+          "away": "Stoke City",
+          "venue": "The Hawthorns",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Wrexham",
+          "away": "Bolton Wanderers",
+          "venue": "Racecourse Road",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "17:30",
+          "home": "Burnley",
+          "away": "Sheffield United",
+          "venue": "Turf Moor",
+          "competition": "Championship",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
         }
       ],
       "sources": [
@@ -1092,188 +1380,6 @@
       ],
       "unavailable": false,
       "fixtures": [
-        {
-          "date": "2026-12-18",
-          "time": "19:45",
-          "home": "Cambridge United",
-          "away": "Stevenage",
-          "venue": "Abbey Stadium",
-          "competition": "League One",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "12:30",
-          "home": "Barnsley",
-          "away": "Huddersfield Town",
-          "venue": "Oakwell Stadium",
-          "competition": "League One",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "12:30",
-          "home": "Sheffield Wednesday",
-          "away": "Luton Town",
-          "venue": "Hillsborough Stadium",
-          "competition": "League One",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "AFC Wimbledon",
-          "away": "Oxford United",
-          "venue": "Cherry Red Records Stadium",
-          "competition": "League One",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Blackpool",
-          "away": "Burton Albion",
-          "venue": "Bloomfield Road",
-          "competition": "League One",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Bromley",
-          "away": "Bradford City",
-          "venue": "Hayes Lane",
-          "competition": "League One",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Leyton Orient",
-          "away": "Notts County",
-          "venue": "Breyer Group Stadium",
-          "competition": "League One",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Plymouth Argyle",
-          "away": "Mansfield Town",
-          "venue": "Home Park",
-          "competition": "League One",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Reading",
-          "away": "Leicester City",
-          "venue": "The Select Car Leasing Stadium",
-          "competition": "League One",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Stockport County",
-          "away": "MK Dons",
-          "venue": "Edgeley Park",
-          "competition": "League One",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Wigan Athletic",
-          "away": "Peterborough United",
-          "venue": "DW Stadium",
-          "competition": "League One",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Wycombe Wanderers",
-          "away": "Doncaster Rovers",
-          "venue": "Adams Park",
-          "competition": "League One",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
-        {
-          "date": "2026-12-22",
-          "time": "19:45",
-          "home": "Mansfield Town",
-          "away": "Leyton Orient",
-          "venue": "One Call Stadium",
-          "competition": "League One",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "EFL (official feed)",
-            "Sky Sports"
-          ]
-        },
         {
           "date": "2026-12-26",
           "time": "15:00",
@@ -1441,6 +1547,330 @@
             "EFL (official feed)",
             "Sky Sports"
           ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "AFC Wimbledon",
+          "away": "Luton Town",
+          "venue": "Cherry Red Records Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Barnsley",
+          "away": "Burton Albion",
+          "venue": "Oakwell Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Blackpool",
+          "away": "Bradford City",
+          "venue": "Bloomfield Road",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Bromley",
+          "away": "Oxford United",
+          "venue": "Hayes Lane",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Cambridge United",
+          "away": "Doncaster Rovers",
+          "venue": "Abbey Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Leyton Orient",
+          "away": "Leicester City",
+          "venue": "Breyer Group Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Plymouth Argyle",
+          "away": "MK Dons",
+          "venue": "Home Park",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Sheffield Wednesday",
+          "away": "Mansfield Town",
+          "venue": "Hillsborough Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Stockport County",
+          "away": "Huddersfield Town",
+          "venue": "Edgeley Park",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Wigan Athletic",
+          "away": "Notts County",
+          "venue": "DW Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "19:45",
+          "home": "Wycombe Wanderers",
+          "away": "Stevenage",
+          "venue": "Adams Park",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2026-12-29",
+          "time": "20:00",
+          "home": "Reading",
+          "away": "Peterborough United",
+          "venue": "The Select Car Leasing Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)",
+            "Sky Sports"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "AFC Wimbledon",
+          "away": "Peterborough United",
+          "venue": "Cherry Red Records Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Barnsley",
+          "away": "Notts County",
+          "venue": "Oakwell Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Blackpool",
+          "away": "Doncaster Rovers",
+          "venue": "Bloomfield Road",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Bromley",
+          "away": "Stevenage",
+          "venue": "Hayes Lane",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Leyton Orient",
+          "away": "Oxford United",
+          "venue": "Breyer Group Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Reading",
+          "away": "MK Dons",
+          "venue": "The Select Car Leasing Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Sheffield Wednesday",
+          "away": "Huddersfield Town",
+          "venue": "Hillsborough Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Wigan Athletic",
+          "away": "Bradford City",
+          "venue": "DW Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "time": "15:00",
+          "home": "Wycombe Wanderers",
+          "away": "Leicester City",
+          "venue": "Adams Park",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Cambridge United",
+          "away": "Mansfield Town",
+          "venue": "Abbey Stadium",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Plymouth Argyle",
+          "away": "Luton Town",
+          "venue": "Home Park",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Stockport County",
+          "away": "Burton Albion",
+          "venue": "Edgeley Park",
+          "competition": "League One",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "EFL (official feed)"
+          ]
         }
       ],
       "sources": [
@@ -1458,7 +1888,7 @@
           "ok": true,
           "error": null,
           "role": "check",
-          "matched": 25
+          "matched": 24
         }
       ],
       "conflicts": [],
@@ -1479,165 +1909,6 @@
       ],
       "unavailable": false,
       "fixtures": [
-        {
-          "date": "2026-12-18",
-          "time": "19:45",
-          "home": "Berkhamsted",
-          "away": "Malvern Town",
-          "venue": "The Glencar Community Stadium",
-          "competition": "Southern League Premier South",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Southern League (official feed)"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Bath City",
-          "away": "Chertsey Town",
-          "venue": "Cannon Clarke Stadium @ Twerton Park",
-          "competition": "Southern League Premier South",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Southern League (official feed)",
-            "BetExplorer"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Frome Town",
-          "away": "Basingstoke Town",
-          "venue": "Badgers Hill Stadium",
-          "competition": "Southern League Premier South",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Southern League (official feed)"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Gosport Borough",
-          "away": "Plymouth Parkway",
-          "venue": "AEI Stadium",
-          "competition": "Southern League Premier South",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Southern League (official feed)",
-            "Plymouth Parkway website"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Hanwell Town",
-          "away": "Bracknell Town",
-          "venue": "Oliver Connell and Sons Community Stadium",
-          "competition": "Southern League Premier South",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Southern League (official feed)"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Hanworth Villa",
-          "away": "Uxbridge",
-          "venue": "Rectory Meadow",
-          "competition": "Southern League Premier South",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Southern League (official feed)"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Havant & Waterlooville",
-          "away": "Evesham United",
-          "venue": "Westleigh Park",
-          "competition": "Southern League Premier South",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Southern League (official feed)"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Poole Town",
-          "away": "Gloucester City",
-          "venue": "Clear Group Stadium",
-          "competition": "Southern League Premier South",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Southern League (official feed)"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Taunton Town",
-          "away": "Chippenham Town",
-          "venue": "Wordsworth Drive",
-          "competition": "Southern League Premier South",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Southern League (official feed)"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Wimborne Town",
-          "away": "Sholing",
-          "venue": "Wyatt Homes Stadium",
-          "competition": "Southern League Premier South",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Southern League (official feed)"
-          ]
-        },
-        {
-          "date": "2026-12-19",
-          "time": "15:00",
-          "home": "Yate Town",
-          "away": "Chichester City",
-          "venue": "South West Interiors Stadium",
-          "competition": "Southern League Premier South",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Southern League (official feed)"
-          ]
-        },
-        {
-          "date": "2026-12-22",
-          "time": "19:45",
-          "home": "Taunton Town",
-          "away": "Frome Town",
-          "venue": "Wordsworth Drive",
-          "competition": "Southern League Premier South",
-          "tag": null,
-          "status": "scheduled",
-          "sources": [
-            "Southern League (official feed)",
-            "BetExplorer"
-          ]
-        },
         {
           "date": "2026-12-26",
           "time": "13:00",
@@ -1757,6 +2028,178 @@
           "sources": [
             "Southern League (official feed)"
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "time": "15:00",
+          "home": "Chichester City",
+          "away": "Gosport Borough",
+          "venue": "Oaklands Park",
+          "competition": "Southern League Premier South",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Southern League (official feed)",
+            "BetExplorer"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "time": "15:00",
+          "home": "Uxbridge",
+          "away": "Chertsey Town",
+          "venue": "Uxbridge FC",
+          "competition": "Southern League Premier South",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Southern League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Bath City",
+          "away": "Frome Town",
+          "venue": "Cannon Clarke Stadium @ Twerton Park",
+          "competition": "Southern League Premier South",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Southern League (official feed)",
+            "BetExplorer"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Bracknell Town",
+          "away": "Basingstoke Town",
+          "venue": "The SB Stadium",
+          "competition": "Southern League Premier South",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Southern League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Chertsey Town",
+          "away": "Hanworth Villa",
+          "venue": "Alwyns Lane",
+          "competition": "Southern League Premier South",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Southern League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Chippenham Town",
+          "away": "Malvern Town",
+          "venue": "Thornbury Surfacing Ltd Stadium",
+          "competition": "Southern League Premier South",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Southern League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Evesham United",
+          "away": "Gloucester City",
+          "venue": "The Spiers & Hartwell Jubilee Stadium",
+          "competition": "Southern League Premier South",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Southern League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Gosport Borough",
+          "away": "Sholing",
+          "venue": "AEI Stadium",
+          "competition": "Southern League Premier South",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Southern League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Hanwell Town",
+          "away": "Berkhamsted",
+          "venue": "Oliver Connell and Sons Community Stadium",
+          "competition": "Southern League Premier South",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Southern League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Havant & Waterlooville",
+          "away": "Chichester City",
+          "venue": "Westleigh Park",
+          "competition": "Southern League Premier South",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Southern League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Poole Town",
+          "away": "Plymouth Parkway",
+          "venue": "Clear Group Stadium",
+          "competition": "Southern League Premier South",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Southern League (official feed)",
+            "Plymouth Parkway website"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Taunton Town",
+          "away": "Yate Town",
+          "venue": "The Sheppy's Stadium",
+          "competition": "Southern League Premier South",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Southern League (official feed)"
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "time": "15:00",
+          "home": "Wimborne Town",
+          "away": "Uxbridge",
+          "venue": "Wyatt Homes Stadium",
+          "competition": "Southern League Premier South",
+          "tag": null,
+          "status": "scheduled",
+          "sources": [
+            "Southern League (official feed)"
+          ]
         }
       ],
       "sources": [
@@ -1789,12 +2232,12 @@
         {
           "kind": "venue",
           "competition": "Southern League Premier South",
-          "text": "Gosport Borough v Plymouth Parkway, Sat 19 Dec: venue wording differs (Southern League (official feed) \"AEI Stadium\", Plymouth Parkway website \"Privett Park\"). Used \"AEI Stadium\"."
+          "text": "Poole Town v Plymouth Parkway, Sat 2 Jan: venue wording differs (Southern League (official feed) \"Clear Group Stadium\", Plymouth Parkway website \"Black Gold Stadium\"). Used \"Clear Group Stadium\"."
         }
       ],
       "notes": [
         "BetExplorer gives a date and time for only some games, so it can cross-check only those. It can also omit postponed games, so it is not used to rule out postponements.",
-        "No postcode stored yet for 16 of 16 home grounds: Basingstoke Town, Bath City, Berkhamsted, Frome Town, Gloucester City, Gosport Borough, Hanwell Town, Hanworth Villa, Havant & Waterlooville, Malvern Town, Plymouth Parkway, Poole Town and 4 more. Add one with: node scripts/postcodes.mjs add \"Team\" \"AB1 2CD\""
+        "No postcode stored yet for 22 of 22 home grounds: Basingstoke Town, Bath City, Berkhamsted, Bracknell Town, Chertsey Town, Chichester City, Chippenham Town, Evesham United, Frome Town, Gloucester City, Gosport Borough, Hanwell Town and 10 more. Add one with: node scripts/postcodes.mjs add \"Team\" \"AB1 2CD\""
       ],
       "postponementCheck": "Southern League Premier South: postponements checked in Southern League (official feed), Plymouth Parkway website (Plymouth Parkway games only); none marked postponed.",
       "hidden": false,
@@ -1982,110 +2425,6 @@
   ],
   "fixtures": [
     {
-      "date": "2026-12-18",
-      "time": "19:45",
-      "home": "Bangor City 1876",
-      "away": "Holyhead Hotspur",
-      "venue": null,
-      "competition": "Novira Cymru North",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "FAW Cymru Leagues website"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "19:45",
-      "home": "Buckley Town",
-      "away": "Caersws",
-      "venue": null,
-      "competition": "Novira Cymru North",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "FAW Cymru Leagues website"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "19:45",
-      "home": "Newtown",
-      "away": "Mold Alexandra",
-      "venue": null,
-      "competition": "Novira Cymru North",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "FAW Cymru Leagues website"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "time": "19:45",
-      "home": "Ruthin Town",
-      "away": "Brickfield Rangers",
-      "venue": null,
-      "competition": "Novira Cymru North",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "FAW Cymru Leagues website"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "14:00",
-      "home": "Bala Town",
-      "away": "Penrhyncoch",
-      "venue": null,
-      "competition": "Novira Cymru North",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "FAW Cymru Leagues website"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "14:00",
-      "home": "Denbigh Town",
-      "away": "Guilsfield",
-      "venue": null,
-      "competition": "Novira Cymru North",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "FAW Cymru Leagues website"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "14:00",
-      "home": "Rhyl 1879",
-      "away": "Llanuwchllyn",
-      "venue": null,
-      "competition": "Novira Cymru North",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "FAW Cymru Leagues website"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "14:30",
-      "home": "Porthmadog",
-      "away": "Gresford Athletic",
-      "venue": null,
-      "competition": "Novira Cymru North",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "FAW Cymru Leagues website"
-      ]
-    },
-    {
       "date": "2026-12-26",
       "time": "13:00",
       "home": "Denbigh Town",
@@ -2190,143 +2529,107 @@
       ]
     },
     {
-      "date": "2026-12-19",
-      "time": "12:30",
-      "home": "Brentford",
-      "away": "Newcastle United",
-      "venue": "Gtech Community Stadium",
-      "competition": "Premier League",
+      "date": "2027-01-02",
+      "time": "12:00",
+      "home": "Guilsfield",
+      "away": "Newtown",
+      "venue": null,
+      "competition": "Novira Cymru North",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "Premier League (official feed)",
-        "Sky Sports"
+        "FAW Cymru Leagues website"
       ]
     },
     {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Bournemouth",
-      "away": "Coventry City",
-      "venue": "Vitality Stadium",
-      "competition": "Premier League",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Premier League (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Leeds United",
-      "away": "Fulham",
-      "venue": "Elland Road",
-      "competition": "Premier League",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Premier League (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Manchester City",
-      "away": "Hull City",
-      "venue": "Etihad Stadium",
-      "competition": "Premier League",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Premier League (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "17:30",
-      "home": "Liverpool",
-      "away": "Tottenham Hotspur",
-      "venue": "Anfield",
-      "competition": "Premier League",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Premier League (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-20",
+      "date": "2027-01-02",
       "time": "14:00",
-      "home": "Brighton & Hove Albion",
-      "away": "Ipswich Town",
-      "venue": "American Express Stadium",
-      "competition": "Premier League",
+      "home": "Bala Town",
+      "away": "Porthmadog",
+      "venue": null,
+      "competition": "Novira Cymru North",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "Premier League (official feed)",
-        "Sky Sports"
+        "FAW Cymru Leagues website"
       ]
     },
     {
-      "date": "2026-12-20",
+      "date": "2027-01-02",
       "time": "14:00",
-      "home": "Nottingham Forest",
-      "away": "Everton",
-      "venue": "The City Ground",
-      "competition": "Premier League",
+      "home": "Bangor City 1876",
+      "away": "Denbigh Town",
+      "venue": null,
+      "competition": "Novira Cymru North",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "Premier League (official feed)",
-        "Sky Sports"
+        "FAW Cymru Leagues website"
       ]
     },
     {
-      "date": "2026-12-20",
+      "date": "2027-01-02",
       "time": "14:00",
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "venue": "Stadium of Light",
-      "competition": "Premier League",
+      "home": "Caersws",
+      "away": "Penrhyncoch",
+      "venue": null,
+      "competition": "Novira Cymru North",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "Premier League (official feed)",
-        "Sky Sports"
+        "FAW Cymru Leagues website"
       ]
     },
     {
-      "date": "2026-12-20",
-      "time": "16:30",
-      "home": "Arsenal",
-      "away": "Manchester United",
-      "venue": "Emirates Stadium",
-      "competition": "Premier League",
+      "date": "2027-01-02",
+      "time": "14:00",
+      "home": "Gresford Athletic",
+      "away": "Llanuwchllyn",
+      "venue": null,
+      "competition": "Novira Cymru North",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "Premier League (official feed)",
-        "Sky Sports"
+        "FAW Cymru Leagues website"
       ]
     },
     {
-      "date": "2026-12-21",
-      "time": "20:00",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "venue": "Stamford Bridge",
-      "competition": "Premier League",
+      "date": "2027-01-02",
+      "time": "14:00",
+      "home": "Holyhead Hotspur",
+      "away": "Rhyl 1879",
+      "venue": "The New Oval",
+      "competition": "Novira Cymru North",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "Premier League (official feed)",
-        "Sky Sports"
+        "FAW Cymru Leagues website"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "14:00",
+      "home": "Mold Alexandra",
+      "away": "Brickfield Rangers",
+      "venue": null,
+      "competition": "Novira Cymru North",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "FAW Cymru Leagues website"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "14:00",
+      "home": "Ruthin Town",
+      "away": "Buckley Town",
+      "venue": null,
+      "competition": "Novira Cymru North",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "FAW Cymru Leagues website"
       ]
     },
     {
@@ -2470,171 +2773,273 @@
       ]
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-29",
+      "time": "19:30",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "venue": "The MKM Stadium",
+      "competition": "Premier League",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Premier League (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:30",
+      "home": "Tottenham Hotspur",
+      "away": "Brighton & Hove Albion",
+      "venue": "Tottenham Hotspur Stadium",
+      "competition": "Premier League",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Premier League (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:15",
+      "home": "Everton",
+      "away": "Manchester City",
+      "venue": "Hill Dickinson Stadium",
+      "competition": "Premier League",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Premier League (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "19:30",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "venue": "Coventry Building Society Arena",
+      "competition": "Premier League",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Premier League (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "19:30",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "venue": "Selhurst Park",
+      "competition": "Premier League",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Premier League (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "19:30",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "venue": "Craven Cottage",
+      "competition": "Premier League",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Premier League (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "19:30",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "venue": "Old Trafford",
+      "competition": "Premier League",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Premier League (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "19:30",
+      "home": "Newcastle United",
+      "away": "Nottingham Forest",
+      "venue": "St. James' Park",
+      "competition": "Premier League",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Premier League (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:15",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "venue": "Villa Park",
+      "competition": "Premier League",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Premier League (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "time": "20:15",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "venue": "Portman Road",
+      "competition": "Premier League",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Premier League (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2027-01-01",
       "time": "20:00",
-      "home": "West Bromwich Albion",
-      "away": "Sheffield United",
-      "venue": "The Hawthorns",
-      "competition": "Championship",
+      "home": "Leeds United",
+      "away": "Everton",
+      "venue": "Elland Road",
+      "competition": "Premier League",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
+        "Premier League (official feed)"
       ]
     },
     {
-      "date": "2026-12-19",
+      "date": "2027-01-02",
       "time": "12:30",
-      "home": "Birmingham City",
-      "away": "West Ham United",
-      "venue": "St Andrew's Stadium",
-      "competition": "Championship",
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United",
+      "venue": "American Express Stadium",
+      "competition": "Premier League",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
+        "Premier League (official feed)"
       ]
     },
     {
-      "date": "2026-12-19",
-      "time": "12:30",
-      "home": "Bristol City",
-      "away": "Cardiff City",
-      "venue": "Ashton Gate Stadium",
-      "competition": "Championship",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "12:30",
-      "home": "Millwall",
-      "away": "Charlton Athletic",
-      "venue": "The Den",
-      "competition": "Championship",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "12:30",
-      "home": "Swansea City",
-      "away": "Preston North End",
-      "venue": "Swansea.com Stadium",
-      "competition": "Championship",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "12:30",
-      "home": "Watford",
-      "away": "Bolton Wanderers",
-      "venue": "Vicarage Road Stadium",
-      "competition": "Championship",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
+      "date": "2027-01-02",
       "time": "15:00",
-      "home": "Burnley",
-      "away": "Stoke City",
-      "venue": "Turf Moor",
-      "competition": "Championship",
+      "home": "Arsenal",
+      "away": "Ipswich Town",
+      "venue": "Emirates Stadium",
+      "competition": "Premier League",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
+        "Premier League (official feed)"
       ]
     },
     {
-      "date": "2026-12-19",
+      "date": "2027-01-02",
       "time": "15:00",
-      "home": "Derby County",
-      "away": "Lincoln City",
-      "venue": "Pride Park Stadium",
-      "competition": "Championship",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "venue": "Gtech Community Stadium",
+      "competition": "Premier League",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
+        "Premier League (official feed)"
       ]
     },
     {
-      "date": "2026-12-19",
+      "date": "2027-01-02",
       "time": "15:00",
-      "home": "Middlesbrough",
-      "away": "Portsmouth",
-      "venue": "Riverside Stadium",
-      "competition": "Championship",
+      "home": "Liverpool",
+      "away": "Coventry City",
+      "venue": "Anfield",
+      "competition": "Premier League",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
+        "Premier League (official feed)"
       ]
     },
     {
-      "date": "2026-12-19",
+      "date": "2027-01-02",
       "time": "15:00",
-      "home": "Norwich City",
-      "away": "Wolverhampton Wanderers",
-      "venue": "Carrow Road",
-      "competition": "Championship",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "venue": "The City Ground",
+      "competition": "Premier League",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
+        "Premier League (official feed)"
       ]
     },
     {
-      "date": "2026-12-19",
+      "date": "2027-01-02",
       "time": "15:00",
-      "home": "Southampton",
-      "away": "Blackburn Rovers",
-      "venue": "St Mary's Stadium",
-      "competition": "Championship",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "venue": "Stadium of Light",
+      "competition": "Premier League",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
+        "Premier League (official feed)"
       ]
     },
     {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Wrexham",
-      "away": "Queens Park Rangers",
-      "venue": "Racecourse Road",
-      "competition": "Championship",
+      "date": "2027-01-02",
+      "time": "17:30",
+      "home": "Bournemouth",
+      "away": "Aston Villa",
+      "venue": "Vitality Stadium",
+      "competition": "Premier League",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
+        "Premier League (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "14:00",
+      "home": "Chelsea",
+      "away": "Newcastle United",
+      "venue": "Stamford Bridge",
+      "competition": "Premier League",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Premier League (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "16:30",
+      "home": "Manchester City",
+      "away": "Tottenham Hotspur",
+      "venue": "Etihad Stadium",
+      "competition": "Premier League",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Premier League (official feed)"
       ]
     },
     {
@@ -2806,12 +3211,26 @@
       ]
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "home": "Wrexham",
+      "away": "Blackburn Rovers",
+      "venue": "Racecourse Road",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
       "time": "19:45",
-      "home": "Cambridge United",
-      "away": "Stevenage",
-      "venue": "Abbey Stadium",
-      "competition": "League One",
+      "home": "Bristol City",
+      "away": "Stoke City",
+      "venue": "Ashton Gate Stadium",
+      "competition": "Championship",
       "tag": null,
       "status": "scheduled",
       "sources": [
@@ -2820,171 +3239,299 @@
       ]
     },
     {
-      "date": "2026-12-19",
-      "time": "12:30",
-      "home": "Barnsley",
-      "away": "Huddersfield Town",
-      "venue": "Oakwell Stadium",
-      "competition": "League One",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "12:30",
-      "home": "Sheffield Wednesday",
-      "away": "Luton Town",
-      "venue": "Hillsborough Stadium",
-      "competition": "League One",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "AFC Wimbledon",
-      "away": "Oxford United",
-      "venue": "Cherry Red Records Stadium",
-      "competition": "League One",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Blackpool",
-      "away": "Burton Albion",
-      "venue": "Bloomfield Road",
-      "competition": "League One",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Bromley",
-      "away": "Bradford City",
-      "venue": "Hayes Lane",
-      "competition": "League One",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Leyton Orient",
-      "away": "Notts County",
-      "venue": "Breyer Group Stadium",
-      "competition": "League One",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Plymouth Argyle",
-      "away": "Mansfield Town",
-      "venue": "Home Park",
-      "competition": "League One",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Reading",
-      "away": "Leicester City",
-      "venue": "The Select Car Leasing Stadium",
-      "competition": "League One",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Stockport County",
-      "away": "MK Dons",
-      "venue": "Edgeley Park",
-      "competition": "League One",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Wigan Athletic",
-      "away": "Peterborough United",
-      "venue": "DW Stadium",
-      "competition": "League One",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Wycombe Wanderers",
-      "away": "Doncaster Rovers",
-      "venue": "Adams Park",
-      "competition": "League One",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "EFL (official feed)",
-        "Sky Sports"
-      ]
-    },
-    {
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "time": "19:45",
-      "home": "Mansfield Town",
-      "away": "Leyton Orient",
-      "venue": "One Call Stadium",
-      "competition": "League One",
+      "home": "Burnley",
+      "away": "Lincoln City",
+      "venue": "Turf Moor",
+      "competition": "Championship",
       "tag": null,
       "status": "scheduled",
       "sources": [
         "EFL (official feed)",
         "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Derby County",
+      "away": "Sheffield United",
+      "venue": "Pride Park Stadium",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Middlesbrough",
+      "away": "Bolton Wanderers",
+      "venue": "Riverside Stadium",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Millwall",
+      "away": "Portsmouth",
+      "venue": "The Den",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Norwich City",
+      "away": "Charlton Athletic",
+      "venue": "Carrow Road",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Swansea City",
+      "away": "Queens Park Rangers",
+      "venue": "Swansea.com Stadium",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Watford",
+      "away": "Wolverhampton Wanderers",
+      "venue": "Vicarage Road Stadium",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "West Bromwich Albion",
+      "away": "Preston North End",
+      "venue": "The Hawthorns",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:00",
+      "home": "Birmingham City",
+      "away": "Cardiff City",
+      "venue": "St Andrew's Stadium",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:15",
+      "home": "Southampton",
+      "away": "West Ham United",
+      "venue": "St Mary's Stadium",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "12:30",
+      "home": "Millwall",
+      "away": "Wolverhampton Wanderers",
+      "venue": "The Den",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Birmingham City",
+      "away": "Portsmouth",
+      "venue": "St Andrew's Stadium",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Bristol City",
+      "away": "West Ham United",
+      "venue": "Ashton Gate Stadium",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Derby County",
+      "away": "Blackburn Rovers",
+      "venue": "Pride Park Stadium",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Middlesbrough",
+      "away": "Preston North End",
+      "venue": "Riverside Stadium",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Norwich City",
+      "away": "Lincoln City",
+      "venue": "Carrow Road",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Southampton",
+      "away": "Cardiff City",
+      "venue": "St Mary's Stadium",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Swansea City",
+      "away": "Charlton Athletic",
+      "venue": "Swansea.com Stadium",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Watford",
+      "away": "Queens Park Rangers",
+      "venue": "Vicarage Road Stadium",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "West Bromwich Albion",
+      "away": "Stoke City",
+      "venue": "The Hawthorns",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Wrexham",
+      "away": "Bolton Wanderers",
+      "venue": "Racecourse Road",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:30",
+      "home": "Burnley",
+      "away": "Sheffield United",
+      "venue": "Turf Moor",
+      "competition": "Championship",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
       ]
     },
     {
@@ -3156,162 +3703,327 @@
       ]
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-29",
       "time": "19:45",
-      "home": "Berkhamsted",
-      "away": "Malvern Town",
-      "venue": "The Glencar Community Stadium",
-      "competition": "Southern League Premier South",
+      "home": "AFC Wimbledon",
+      "away": "Luton Town",
+      "venue": "Cherry Red Records Stadium",
+      "competition": "League One",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "Southern League (official feed)"
+        "EFL (official feed)",
+        "Sky Sports"
       ]
     },
     {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Bath City",
-      "away": "Chertsey Town",
-      "venue": "Cannon Clarke Stadium @ Twerton Park",
-      "competition": "Southern League Premier South",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Southern League (official feed)",
-        "BetExplorer"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Frome Town",
-      "away": "Basingstoke Town",
-      "venue": "Badgers Hill Stadium",
-      "competition": "Southern League Premier South",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Southern League (official feed)"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Gosport Borough",
-      "away": "Plymouth Parkway",
-      "venue": "AEI Stadium",
-      "competition": "Southern League Premier South",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Southern League (official feed)",
-        "Plymouth Parkway website"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Hanwell Town",
-      "away": "Bracknell Town",
-      "venue": "Oliver Connell and Sons Community Stadium",
-      "competition": "Southern League Premier South",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Southern League (official feed)"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Hanworth Villa",
-      "away": "Uxbridge",
-      "venue": "Rectory Meadow",
-      "competition": "Southern League Premier South",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Southern League (official feed)"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Havant & Waterlooville",
-      "away": "Evesham United",
-      "venue": "Westleigh Park",
-      "competition": "Southern League Premier South",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Southern League (official feed)"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Poole Town",
-      "away": "Gloucester City",
-      "venue": "Clear Group Stadium",
-      "competition": "Southern League Premier South",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Southern League (official feed)"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Taunton Town",
-      "away": "Chippenham Town",
-      "venue": "Wordsworth Drive",
-      "competition": "Southern League Premier South",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Southern League (official feed)"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Wimborne Town",
-      "away": "Sholing",
-      "venue": "Wyatt Homes Stadium",
-      "competition": "Southern League Premier South",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Southern League (official feed)"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "time": "15:00",
-      "home": "Yate Town",
-      "away": "Chichester City",
-      "venue": "South West Interiors Stadium",
-      "competition": "Southern League Premier South",
-      "tag": null,
-      "status": "scheduled",
-      "sources": [
-        "Southern League (official feed)"
-      ]
-    },
-    {
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "time": "19:45",
-      "home": "Taunton Town",
-      "away": "Frome Town",
-      "venue": "Wordsworth Drive",
-      "competition": "Southern League Premier South",
+      "home": "Barnsley",
+      "away": "Burton Albion",
+      "venue": "Oakwell Stadium",
+      "competition": "League One",
       "tag": null,
       "status": "scheduled",
       "sources": [
-        "Southern League (official feed)",
-        "BetExplorer"
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Blackpool",
+      "away": "Bradford City",
+      "venue": "Bloomfield Road",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Bromley",
+      "away": "Oxford United",
+      "venue": "Hayes Lane",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Cambridge United",
+      "away": "Doncaster Rovers",
+      "venue": "Abbey Stadium",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Leyton Orient",
+      "away": "Leicester City",
+      "venue": "Breyer Group Stadium",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Plymouth Argyle",
+      "away": "MK Dons",
+      "venue": "Home Park",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Sheffield Wednesday",
+      "away": "Mansfield Town",
+      "venue": "Hillsborough Stadium",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Stockport County",
+      "away": "Huddersfield Town",
+      "venue": "Edgeley Park",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Wigan Athletic",
+      "away": "Notts County",
+      "venue": "DW Stadium",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:45",
+      "home": "Wycombe Wanderers",
+      "away": "Stevenage",
+      "venue": "Adams Park",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:00",
+      "home": "Reading",
+      "away": "Peterborough United",
+      "venue": "The Select Car Leasing Stadium",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)",
+        "Sky Sports"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "AFC Wimbledon",
+      "away": "Peterborough United",
+      "venue": "Cherry Red Records Stadium",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Barnsley",
+      "away": "Notts County",
+      "venue": "Oakwell Stadium",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Blackpool",
+      "away": "Doncaster Rovers",
+      "venue": "Bloomfield Road",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Bromley",
+      "away": "Stevenage",
+      "venue": "Hayes Lane",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Leyton Orient",
+      "away": "Oxford United",
+      "venue": "Breyer Group Stadium",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Reading",
+      "away": "MK Dons",
+      "venue": "The Select Car Leasing Stadium",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Sheffield Wednesday",
+      "away": "Huddersfield Town",
+      "venue": "Hillsborough Stadium",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Wigan Athletic",
+      "away": "Bradford City",
+      "venue": "DW Stadium",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:00",
+      "home": "Wycombe Wanderers",
+      "away": "Leicester City",
+      "venue": "Adams Park",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Cambridge United",
+      "away": "Mansfield Town",
+      "venue": "Abbey Stadium",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Plymouth Argyle",
+      "away": "Luton Town",
+      "venue": "Home Park",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Stockport County",
+      "away": "Burton Albion",
+      "venue": "Edgeley Park",
+      "competition": "League One",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "EFL (official feed)"
       ]
     },
     {
@@ -3427,6 +4139,178 @@
       "home": "Yate Town",
       "away": "Bath City",
       "venue": "South West Interiors Stadium",
+      "competition": "Southern League Premier South",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Southern League (official feed)"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "time": "15:00",
+      "home": "Chichester City",
+      "away": "Gosport Borough",
+      "venue": "Oaklands Park",
+      "competition": "Southern League Premier South",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Southern League (official feed)",
+        "BetExplorer"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "time": "15:00",
+      "home": "Uxbridge",
+      "away": "Chertsey Town",
+      "venue": "Uxbridge FC",
+      "competition": "Southern League Premier South",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Southern League (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Bath City",
+      "away": "Frome Town",
+      "venue": "Cannon Clarke Stadium @ Twerton Park",
+      "competition": "Southern League Premier South",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Southern League (official feed)",
+        "BetExplorer"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Bracknell Town",
+      "away": "Basingstoke Town",
+      "venue": "The SB Stadium",
+      "competition": "Southern League Premier South",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Southern League (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Chertsey Town",
+      "away": "Hanworth Villa",
+      "venue": "Alwyns Lane",
+      "competition": "Southern League Premier South",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Southern League (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Chippenham Town",
+      "away": "Malvern Town",
+      "venue": "Thornbury Surfacing Ltd Stadium",
+      "competition": "Southern League Premier South",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Southern League (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Evesham United",
+      "away": "Gloucester City",
+      "venue": "The Spiers & Hartwell Jubilee Stadium",
+      "competition": "Southern League Premier South",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Southern League (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Gosport Borough",
+      "away": "Sholing",
+      "venue": "AEI Stadium",
+      "competition": "Southern League Premier South",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Southern League (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Hanwell Town",
+      "away": "Berkhamsted",
+      "venue": "Oliver Connell and Sons Community Stadium",
+      "competition": "Southern League Premier South",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Southern League (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Havant & Waterlooville",
+      "away": "Chichester City",
+      "venue": "Westleigh Park",
+      "competition": "Southern League Premier South",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Southern League (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Poole Town",
+      "away": "Plymouth Parkway",
+      "venue": "Clear Group Stadium",
+      "competition": "Southern League Premier South",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Southern League (official feed)",
+        "Plymouth Parkway website"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Taunton Town",
+      "away": "Yate Town",
+      "venue": "The Sheppy's Stadium",
+      "competition": "Southern League Premier South",
+      "tag": null,
+      "status": "scheduled",
+      "sources": [
+        "Southern League (official feed)"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "15:00",
+      "home": "Wimborne Town",
+      "away": "Uxbridge",
+      "venue": "Wyatt Homes Stadium",
       "competition": "Southern League Premier South",
       "tag": null,
       "status": "scheduled",
