@@ -18,7 +18,6 @@ import * as premierLeague from './collect/premier-league.mjs';
 import * as efl from './collect/efl.mjs';
 import * as sky from './collect/sky.mjs';
 import * as uefa from './collect/uefa.mjs';
-import * as espn from './collect/espn.mjs';
 import * as southern from './collect/southern-league.mjs';
 import * as parkway from './collect/parkway.mjs';
 import * as betexplorer from './collect/betexplorer.mjs';
@@ -128,11 +127,6 @@ export async function build({ now = new Date(), write = true, log = console.log,
     for (const c of ['Premier League', 'Championship', 'League One', 'Wales', 'FA Cup', 'Champions League', 'Europa League']) { out[c] = await sky.collect(c, today); await sleep(1000); }
     return out;
   })();
-  const espnPages = (async () => {
-    const intl = [];
-    for (const k of espn.INTL_PAGES) { intl.push(await espn.collect(k)); await sleep(1000); }
-    return { intl: espn.merge(intl), faCup: await espn.collect('eng.fa') };
-  })();
   const faPages = (async () => {
     const trophy = await fa.collect('FA Trophy'); await sleep(1000);
     return { trophy, cup: await fa.collect('FA Cup') };
@@ -144,8 +138,8 @@ export async function build({ now = new Date(), write = true, log = console.log,
     return { s, pw, bet };
   })();
 
-  const [pl, eflRes, skyRes, uefaRes, espnRes, so, faw, faRes, welsh, uefaClubs] = await Promise.all([
-    premierLeague.collect(ctx), efl.collect(ctx), skyPages, uefa.collect(ctx), espnPages, southernRoutes, cymru.collect(ctx), faPages, welshCup.collect(ctx), uefa.collectClubs(ctx),
+  const [pl, eflRes, skyRes, uefaRes, so, faw, faRes, welsh, uefaClubs] = await Promise.all([
+    premierLeague.collect(ctx), efl.collect(ctx), skyPages, uefa.collect(ctx), southernRoutes, cymru.collect(ctx), faPages, welshCup.collect(ctx), uefa.collectClubs(ctx),
   ]);
 
   const { s: sfl, pw, bet } = so;
@@ -155,14 +149,14 @@ export async function build({ now = new Date(), write = true, log = console.log,
 
   const wales = split(uefaRes).wales, intl = split(uefaRes).other;
   const sourcesByKey = {
-    wales: [wales, split(espnRes.intl).wales, skyRes.Wales],
-    internationals: [intl, split(espnRes.intl).other],
+    wales: [wales, skyRes.Wales],
+    internationals: [intl],
     'premier-league': [pl, skyRes['Premier League']],
     championship: [eflRes.Championship, skyRes.Championship],
     'league-one': [eflRes['League One'], skyRes['League One']],
     'southern-premier-south': southernResults,
     'cymru-north': [faw],
-    'fa-cup': [faRes.cup, skyRes['FA Cup'], espnRes.faCup, parkwayCups(pw, /fa cup/i)],
+    'fa-cup': [faRes.cup, skyRes['FA Cup'], parkwayCups(pw, /fa cup/i)],
     'fa-trophy': [faRes.trophy, sfl.trophy, parkwayCups(pw, /fa trophy/i)],
     'welsh-cup': [welsh],
     'champions-league': [uefaClubs[1], skyRes['Champions League']],

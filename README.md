@@ -54,7 +54,7 @@ The same report in Welsh is at `cy/` (https://tydalen-wof.github.io/wof/cy/). A 
 
 ## Sources
 
-One request per source page per run (the Southern League feed takes two pages plus one for FA Trophy ties; the FA, Sky and ESPN have one page per competition). No retries.
+One request per source page per run (the Southern League feed takes two pages plus one for FA Trophy ties; the FA and Sky have one page per competition). No retries.
 User agent: `wof-fixtures-bot/1.0`. bbc.co.uk is never used.
 The first source listed is the main list. The others are cross-checked against it.
 
@@ -62,17 +62,16 @@ The first source listed is the main list. The others are cross-checked against i
 | --- | --- |
 | Premier League | Premier League official feed; Sky Sports |
 | Championship, League One | EFL official feed (plus its team feed for stadiums); Sky Sports |
-| Wales men's, other internationals | UEFA official feed; ESPN (Eastern time, converted); Sky Sports (Wales page, Wales only) |
+| Wales men's, other internationals | UEFA official feed; Sky Sports (Wales page, Wales only). Other internationals have no cross-check |
 | Southern League Premier South | Southern League JSON feed; if it fails, Parkway site (Parkway games) plus BetExplorer (other games). Cross-checks: Parkway site (Parkway games), BetExplorer (CET, converted) |
 | Novira Cymru North | faw.cymru (team names from match URLs; no venues; no postponement status) |
-| FA Cup | The FA's fixtures page (next round only); cross-checks: Sky Sports, ESPN, Parkway site (Parkway ties) |
+| FA Cup | The FA's fixtures page (next round only); cross-checks: Sky Sports, Parkway site (Parkway ties) |
 | FA Trophy | The FA's fixtures page (next round only), plus the Southern League feed, which adds ties for its own clubs and supplies their venues and postponements; cross-check: Parkway site |
 | FAW Welsh Cup | faw.cymru (same reader as Cymru North) |
-| UEFA Champions League, UEFA Europa League | UEFA official feed (one request for both); cross-check: Sky Sports. ESPN's default pages show only past matchdays, so it is not used |
+| UEFA Champions League, UEFA Europa League | UEFA official feed (one request for both); cross-check: Sky Sports. |
 
-Not used: ESPN's API host and Football Web Pages (both refuse automated requests); TNT, VAVEL and isthefootballon
+Not used: ESPN (no GitHub Actions build has been able to read its schedule pages, and its API host refuses automated requests); Football Web Pages (refuses automated requests); TNT, VAVEL and isthefootballon
 (no complete fixture list); Sky (it has no FA Trophy page).
-ESPN's default schedule pages show only some match days, so they are compared only on the days they show.
 
 ### Cup sections
 

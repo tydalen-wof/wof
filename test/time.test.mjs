@@ -1,10 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { fromCET, fromET, utcToUk, isoToUk, londonToday, windowFor, addDays, londonStamp, wallToUtcMs } from '../scripts/lib/time.mjs';
+import { fromCET, convertWall, utcToUk, isoToUk, londonToday, windowFor, addDays, londonStamp, wallToUtcMs } from '../scripts/lib/time.mjs';
 
 // UK clocks: BST starts Sun 29 Mar 2026 and ends Sun 25 Oct 2026 (01:00 UTC both times).
 // Central Europe changes at the same instant, so CET -> UK is always one hour earlier.
-// US Eastern changes on 8 Mar and 1 Nov 2026, so the ET -> UK gap shifts between 4 and 5 hours.
+// US Eastern changes on 8 Mar and 1 Nov 2026, so the ET -> UK gap shifts between 4 and 5 hours. No source uses it now;
+// it is kept as the hardest case for convertWall, because its changeover dates differ from the UK's.
+const fromET = (date, time) => convertWall(date, time, 'America/New_York');
 
 test('CET to UK: winter (GMT)', () => {
   assert.deepEqual(fromCET('2026-11-17', '20:45'), { date: '2026-11-17', time: '19:45' });
@@ -37,7 +39,7 @@ test('CET to UK: spring 2027 change (28 Mar)', () => {
 
 test('ET to UK: normal winter gap is 5 hours', () => {
   assert.deepEqual(fromET('2026-01-17', '12:00'), { date: '2026-01-17', time: '17:00' });
-  assert.deepEqual(fromET('2026-11-14', '12:00'), { date: '2026-11-14', time: '17:00' }); // ESPN: "Sat 14 Nov 12:00 pm GMT-05:00"
+  assert.deepEqual(fromET('2026-11-14', '12:00'), { date: '2026-11-14', time: '17:00' });
 });
 
 test('ET to UK: normal summer gap is 5 hours', () => {

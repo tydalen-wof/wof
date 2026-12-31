@@ -61,7 +61,7 @@ export const DATA = {
       sources: [
         { name: 'Premier League (official feed)', ok: true, role: 'base' },
         { name: 'Sky Sports', ok: true, role: 'check' },
-        { name: 'ESPN', ok: false, error: 'HTTP 403', role: 'check' },
+        { name: 'Example site', ok: false, error: 'HTTP 403', role: 'check' },
       ],
     }),
     sec('championship', 'English', 'Championship', 'rows', ['Wrexham'], [fx('2026-11-21', '15:00', 'Lincoln City', 'Wrexham', 'LNER Stadium')], { hidden: true, notes: ['hidden-section note'], conflicts: [{ kind: 'time', text: 'hidden-section conflict' }] }),
