@@ -21,9 +21,9 @@ npm test
 ## Publishing
 
 - Pages: Settings > Pages > Deploy from branch > `main` / root.
-- `.github/workflows/report.yml` runs Thursdays 05:30 UTC and on demand (Actions > Weekly fixtures report > Run workflow).
+- `.github/workflows/report.yml` runs on demand (Actions > Weekly fixtures report > Run workflow) and on a schedule: first at Thursday 00:17 UTC, then fallbacks through Thursday morning and early Friday. Scheduled runs skip themselves if the data is under 6 days old.
 - It builds, tests, then commits `index.html`, `cy/index.html`, `data/fixtures.json` and `data/postcodes.json` if they changed. A failed build or test commits nothing.
-- Scheduled runs can be delayed by GitHub during busy periods. The page states its own checked-at time.
+- GitHub often starts scheduled runs hours late (6 to 7 hours is common here), hence the early first attempt. The page states its own checked-at time.
 
 ## Page layout
 
