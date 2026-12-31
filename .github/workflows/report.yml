@@ -2,6 +2,7 @@ name: Weekly fixtures report
 
 on:
   schedule:
+    - cron: '17 0 * * 4'   # first attempt: Thursday 00:17 UTC, because GitHub often starts scheduled runs 6-7 hours late. Already Thursday in the UK all year, so the window is right even if it runs on time.
     - cron: '43 7 * * 4'   # fallback: Thursday 07:43 UTC, skipped if this week's data is already fresh
     - cron: '43 5 * * 5'   # fallback: Friday 05:43 UTC, same guard
     - cron: '41 8 * * 4'   # extra Thursday-morning fallback: GitHub delays/drops scheduled runs, so spread attempts across the morning
