@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T09:46:57.914Z",
-  "checkedAt": "2026-12-31 09:46 GMT",
+  "generatedAt": "2026-12-31T10:00:12.744Z",
+  "checkedAt": "2026-12-31 10:00 GMT",
   "window": {
     "start": "2026-12-31",
     "end": "2027-01-10"
@@ -74,7 +74,7 @@
         "Sky Sports could not be read (no fixtures found in page (layout may have changed)). It was not used.",
         "Followed team \"Wales\" was not found in the UEFA (official feed) team list. Check its spelling in config/teams.json."
       ],
-      "postponementCheck": "Wales men's internationals: postponements checked in UEFA (official feed); none marked postponed.",
+      "postponementCheck": "Wales men's internationals: no games listed, so there were no postponements to check.",
       "hidden": true,
       "logo": "assets/logos/wales.svg",
       "logoChip": "dark"
@@ -114,7 +114,7 @@
       "notes": [
         "ESPN could not be read (page data not found (layout may have changed)). It was not used."
       ],
-      "postponementCheck": "Other UK and European internationals: postponements checked in UEFA (official feed); none marked postponed.",
+      "postponementCheck": "Other UK and European internationals: no games listed, so there were no postponements to check.",
       "hidden": true,
       "logo": "assets/logos/internationals.svg"
     },
@@ -605,7 +605,7 @@
       ],
       "conflicts": [],
       "notes": [],
-      "postponementCheck": "Premier League: postponements checked in Premier League (official feed), Sky Sports; none marked postponed.",
+      "postponementCheck": "Premier League: postponements checked in Premier League (official feed); none marked postponed. Not checked in Sky Sports, which could be read but listed none of these games.",
       "hidden": false,
       "logo": "assets/logos/premier-league.png"
     },
@@ -798,7 +798,7 @@
       "notes": [
         "The EFL team feed lists no stadium for Burnley. Their grounds come from the fallback list in config/teams.json, not from a feed."
       ],
-      "postponementCheck": "Championship: postponements checked in EFL (official feed), Sky Sports; none marked postponed.",
+      "postponementCheck": "Championship: postponements checked in EFL (official feed); none marked postponed. Not checked in Sky Sports, which could be read but listed none of these games.",
       "hidden": false,
       "logo": "assets/logos/championship.png"
     },
@@ -1122,7 +1122,7 @@
       "notes": [
         "The EFL team feed lists no stadium for Luton Town, Bromley. Their grounds come from the fallback list in config/teams.json, not from a feed."
       ],
-      "postponementCheck": "League One: postponements checked in EFL (official feed), Sky Sports; 6 marked postponed (listed above).",
+      "postponementCheck": "League One: postponements checked in EFL (official feed); 6 marked postponed (listed above). Not checked in Sky Sports, which could be read but listed none of these games.",
       "hidden": false,
       "logo": "assets/logos/league-one.png"
     },
@@ -1464,7 +1464,7 @@
         "BetExplorer gives a date and time for only some games, so it can cross-check only those. It can also omit postponed games, so it is not used to rule out postponements.",
         "No postcode stored yet for 18 of 18 home grounds: Bath City, Berkhamsted, Bracknell Town, Chertsey Town, Chichester City, Chippenham Town, Evesham United, Gosport Borough, Hanwell Town, Hanworth Villa, Havant & Waterlooville, Plymouth Parkway and 6 more. Add one with: node scripts/postcodes.mjs add \"Team\" \"AB1 2CD\""
       ],
-      "postponementCheck": "Southern League Premier South: postponements checked in Southern League (official feed), Plymouth Parkway website (Plymouth Parkway games only); none marked postponed.",
+      "postponementCheck": "Southern League Premier South: postponements checked in Southern League (official feed), Plymouth Parkway website (2 of 22 games); none marked postponed.",
       "hidden": false,
       "postcodes": {
         "2027-01-09|Plymouth Parkway|Hanwell Town": "Postcode not found"
@@ -1788,7 +1788,7 @@
         "ESPN could not be read (page data not found (layout may have changed)). It was not used.",
         "The FA page lists only the next round of FA Cup ties, with no venues or postponement status."
       ],
-      "postponementCheck": "FA Cup: postponements checked in Sky Sports, Plymouth Parkway website (Plymouth Parkway games only); none marked postponed.",
+      "postponementCheck": "FA Cup: postponements could not be checked: the sources that report them (Sky Sports, Plymouth Parkway website) list none of these 20 games. Check the clubs before travelling.",
       "hidden": false,
       "postcodes": {},
       "logo": "assets/logos/fa-cup.png"
@@ -1833,7 +1833,7 @@
       "notes": [
         "The FA page lists only the next round of FA Trophy ties, with no venues or postponement status."
       ],
-      "postponementCheck": "FA Trophy: postponements could only be checked for part of this section (Southern League (official feed) (Southern League clubs only), Plymouth Parkway website (Plymouth Parkway games only)); none marked postponed. Other ties could not be checked, so check the clubs before travelling.",
+      "postponementCheck": "FA Trophy: no games listed, so there were no postponements to check.",
       "hidden": true,
       "logo": "assets/logos/fa-trophy.svg"
     },
@@ -1869,7 +1869,7 @@
       ],
       "conflicts": [],
       "notes": [],
-      "postponementCheck": "UEFA Champions League: postponements checked in UEFA (official feed), Sky Sports; none marked postponed.",
+      "postponementCheck": "UEFA Champions League: no games listed, so there were no postponements to check.",
       "hidden": true,
       "logo": "assets/logos/champions-league.svg"
     },
@@ -1905,7 +1905,7 @@
       ],
       "conflicts": [],
       "notes": [],
-      "postponementCheck": "UEFA Europa League: postponements checked in UEFA (official feed), Sky Sports; none marked postponed.",
+      "postponementCheck": "UEFA Europa League: no games listed, so there were no postponements to check.",
       "hidden": true,
       "logo": "assets/logos/europa-league.svg"
     }
