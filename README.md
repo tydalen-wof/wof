@@ -100,6 +100,7 @@ fixtures. The build reads the JSON API the page itself loads, in `scripts/collec
 - Where sources disagree on date, time or home/away, the majority wins. A tie keeps the main source's value.
 - A game marked postponed (P-P, PP, postponed) in any source is shown as postponed.
 - An unreadable source is never treated as "no postponements". The notes say which sections could not be checked.
+- A source counts as a postponement check only for the games it listed. If it could be read but listed none of the games in the window, the notes say so.
 - Unknown times and venues show `TBC`. Nothing is guessed.
 - Conflicts, failed sources, caveats and the checked-at time go in the "Before you travel" accordion.
 

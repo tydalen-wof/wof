@@ -11,6 +11,7 @@ import { sortFixtures, result } from './lib/fixture.mjs';
 import { teamKey, makeResolver } from './lib/teams.mjs';
 import { loadLookup, saveLookup, makeFinder, applyLookup, mergeAdditions, LOOKUP_PATH } from './lib/postcodes.mjs';
 import { shouldHide } from './lib/visibility.mjs';
+import { postponementLine } from './lib/postponements.mjs';
 import { renderPage } from './render.mjs';
 import { makeLang } from './lib/i18n.mjs';
 import * as premierLeague from './collect/premier-league.mjs';
@@ -61,21 +62,6 @@ function split(res) {
 function parkwayCups(pw, re) {
   if (!pw.ok) return pw;
   return { ...pw, fixtures: (pw.cupTies ?? []).filter(f => re.test(f.tag ?? '')), complete: false };
-}
-
-function postponementLine(name, results, fixtures) {
-  const capable = results.filter(r => r.ok && r.postponements);
-  const full = capable.filter(r => !r.partialNote);
-  const n = fixtures.filter(f => f.status === 'postponed').length;
-  const found = n ? `${n} marked postponed (listed above)` : 'none marked postponed';
-  if (!capable.length) {
-    return `${name}: postponements could not be checked: none of the sources for this section report them, or none could be read. Check the clubs before travelling.`;
-  }
-  const list = rs => [...new Set(rs.map(r => (r.partialNote ? `${r.name} (${r.partialNote})` : r.name)))].join(', ');
-  if (!full.length) {
-    return `${name}: postponements could only be checked for part of this section (${list(capable)}); ${found}. Other ties could not be checked, so check the clubs before travelling.`;
-  }
-  return `${name}: postponements checked in ${list(capable)}; ${found}.`;
 }
 
 function sectionFrom(def, rec, results, config, extraNotes = []) {
