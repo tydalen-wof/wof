@@ -176,7 +176,7 @@ test('lines the page writes itself in "Before you travel" are translated, with n
   assert.match(body, /Novira Gogledd Cymru: lleoliad i'w gadarnhau ar gyfer Bala Town v Holyhead Hotspur, Sad 14 Tach\./);
   assert.match(body, /Heb eu dangos yr wythnos hon, gan nad oes unrhyw un o'r timau a enwir \(config\/teams\.json\) yn chwarae: Y Bencampwriaeth, Cynghrair Europa UEFA\./);
   assert.match(body, /Gwiriwyd am<\/p><p>2026-11-12 05:30 GMT \(amser y DU\)/);
-  assert.match(body, /Uwch Gynghrair Lloegr: Premier League \(official feed\) \(prif restr\); Sky Sports \(croeswirio\)\. ESPN wedi methu: HTTP 403\./);
+  assert.match(body, /Uwch Gynghrair Lloegr: Premier League \(official feed\) \(prif restr\); Sky Sports \(croeswirio\)\. Example site wedi methu: HTTP 403\./);
   assert.match(body, /Gemau rhyngwladol dynion Cymru: ni ellid darllen unrhyw ffynhonnell\./);
 });
 

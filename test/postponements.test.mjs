@@ -45,7 +45,7 @@ test('through reconcile: Sky showing only December does not count as checking Ja
   const fx = (date, home, away, source) => makeFixture({ date, time: '15:00', home, away, competition: 'L', source });
   const base = result({ name: 'Feed', url: 'a', postponements: true }, { fixtures: [fx('2027-01-02', 'Arsenal', 'Everton', 'Feed')] });
   const dec = result({ name: 'Sky Sports', url: 'b', postponements: true }, { fixtures: [fx('2026-12-30', 'Everton', 'Arsenal', 'Sky Sports')], covers: new Set(['2026-12-30']), complete: false });
-  const results = [base, dec, failure({ name: 'ESPN', url: 'c', postponements: true }, new Error('x'))];
+  const results = [base, dec, failure({ name: 'Broken site', url: 'c', postponements: true }, new Error('x'))];
   const rec = reconcile({ competition: 'L', results, window: { start: '2026-12-31', end: '2027-01-10' } });
   assert.equal(postponementLine('L', results, rec.fixtures),
     'L: postponements checked in Feed; none marked postponed. Not checked in Sky Sports, which could be read but listed none of these games.');

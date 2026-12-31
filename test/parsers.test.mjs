@@ -4,7 +4,6 @@ import { inferDate, parseSky } from '../scripts/collect/sky.mjs';
 import { parseFaw, slugToName } from '../scripts/collect/faw.mjs';
 import { parseFa, parseFaDate } from '../scripts/collect/fa.mjs';
 import { parseBetDate, parseBetExplorer } from '../scripts/collect/betexplorer.mjs';
-import { parseEasternDetail, parseEspn } from '../scripts/collect/espn.mjs';
 import { parseParkway } from '../scripts/collect/parkway.mjs';
 import { parseSouthern, parseTrophy, validateLeagueItems } from '../scripts/collect/southern-league.mjs';
 import { parseUefa, parseUefaClubs } from '../scripts/collect/uefa.mjs';
@@ -50,26 +49,6 @@ test('BetExplorer: CET to UK across the autumn changeover', () => {
   const { fixtures, undated } = parseBetExplorer(html, '2026-10-20');
   assert.deepEqual(fixtures.map(f => [f.date, f.time]), [['2026-10-24', '19:45'], ['2026-10-25', '19:45']]);   // CEST->BST, then CET->GMT
   assert.equal(undated, 1);
-});
-
-test('ESPN: Eastern detail text converts to UK time', () => {
-  assert.deepEqual(parseEasternDetail('Sat, November 14th at 12:00 pm GMT-05:00', '2026'), { date: '2026-11-14', time: '17:00' });
-  assert.deepEqual(parseEasternDetail('Sun, March 8th at 12:00 am GMT-05:00', '2026'), { date: '2026-03-08', time: '05:00' });
-  assert.deepEqual(parseEasternDetail('Mon, March 9th at 12:00 pm GMT-04:00', '2026'), { date: '2026-03-09', time: '16:00' });
-  assert.equal(parseEasternDetail('Postponed', '2026'), null);
-});
-
-test('ESPN: prefers the UTC instant, falls back to Eastern text, reports only fully shown days as covered', () => {
-  const ev = (o) => ({ competitors: [{ isHome: true, displayName: o.home }, { isHome: false, displayName: o.away }], venue: { fullName: 'Somewhere' }, status: { state: 'pre', detail: o.detail }, ...o.extra });
-  const days = {
-    20261114: [ev({ home: 'Norway', away: 'Wales', detail: 'Sat, November 14th at 12:00 pm GMT-05:00', extra: { date: '2026-11-14T17:00Z' } }),
-               ev({ home: 'Ukraine', away: 'Georgia', detail: 'Sat, November 14th at 3:00 pm GMT-05:00' })],
-    20261115: [ev({ home: 'Spain', away: 'England', detail: 'x', extra: { date: '2026-11-16T00:30Z' } })],   // UK date differs from the page's day key
-  };
-  const html = `<script>window['__espnfitt__']=${JSON.stringify({ page: { content: { events: days } } })};</script>`;
-  const { fixtures, covers } = parseEspn(html);
-  assert.deepEqual(fixtures.map(f => [f.date, f.time]), [['2026-11-14', '17:00'], ['2026-11-14', '20:00'], ['2026-11-16', '00:30']]);
-  assert.deepEqual([...covers], ['2026-11-14']);
 });
 
 test('Parkway: reads rows, ignores N/A venues, flags postponements, separates cup ties', () => {

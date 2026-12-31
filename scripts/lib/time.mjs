@@ -1,7 +1,6 @@
-// All time handling goes through Intl, so GMT/BST (and CET/CEST, EST/EDT) changes are never hard-coded.
+// All time handling goes through Intl, so GMT/BST (and CET/CEST) changes are never hard-coded.
 export const LONDON = 'Europe/London';
 export const CET_ZONE = 'Europe/Berlin';       // CET/CEST: switches on the same instant as the UK
-export const ET_ZONE = 'America/New_York';     // EST/EDT: switches on different dates to the UK
 
 const fmtCache = new Map();
 function fmt(tz) {
@@ -50,7 +49,6 @@ export function convertWall(date, time, fromTz) {
   return utcToUk(wallToUtcMs(date, time, fromTz));
 }
 export const fromCET = (date, time) => convertWall(date, time, CET_ZONE);
-export const fromET = (date, time) => convertWall(date, time, ET_ZONE);
 
 /** ISO string (with Z or offset) or epoch ms -> UK date/time. */
 export function isoToUk(iso) {
